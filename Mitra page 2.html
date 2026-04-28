@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Waste Submission - Hymo Flour Partner</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f4f5",
+                        "surface-bright": "#f8f9fa",
+                        "on-surface-variant": "#3e4a3f",
+                        "inverse-surface": "#2e3132",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#00210c",
+                        "primary": "#006c34",
+                        "on-secondary-fixed-variant": "#005309",
+                        "on-primary-container": "#fffffa",
+                        "tertiary-fixed": "#ffd9dc",
+                        "on-secondary-fixed": "#002202",
+                        "surface-variant": "#e1e3e4",
+                        "secondary": "#006e10",
+                        "tertiary-container": "#c15062",
+                        "primary-fixed": "#8cf9a8",
+                        "on-surface": "#191c1d",
+                        "inverse-primary": "#70dc8e",
+                        "surface-tint": "#006d35",
+                        "background": "#f8f9fa",
+                        "outline": "#6e7a6e",
+                        "primary-container": "#028844",
+                        "on-secondary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "secondary-fixed-dim": "#73de69",
+                        "outline-variant": "#bdcabc",
+                        "on-primary": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "secondary-fixed": "#8ffb82",
+                        "on-tertiary-fixed": "#400010",
+                        "on-tertiary-fixed-variant": "#842136",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-container": "#fffeff",
+                        "on-error": "#ffffff",
+                        "on-background": "#191c1d",
+                        "on-primary-fixed-variant": "#005227",
+                        "on-secondary-container": "#007511",
+                        "surface-container": "#edeeef",
+                        "tertiary-fixed-dim": "#ffb2ba",
+                        "secondary-container": "#8ffb82",
+                        "primary-fixed-dim": "#70dc8e",
+                        "on-tertiary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f0f1f2",
+                        "error": "#ba1a1a",
+                        "surface-dim": "#d9dadb",
+                        "tertiary": "#a1384b",
+                        "surface": "#f8f9fa"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "40px",
+                        "unit": "8px",
+                        "margin-mobile": "16px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"],
+                        "title-sm": ["Inter"],
+                        "headline-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "title-sm": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom Input Utilities */
+        .form-input-focus:focus-within {
+            border-color: theme('colors.primary');
+            box-shadow: 0 0 0 1px theme('colors.primary');
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopAppBar JSON Exec -->
+<header class="bg-white dark:bg-slate-900 docked full-width top-0 z-50 border-b border-slate-200 dark:border-slate-800 flat no shadows">
+<div class="flex justify-between items-center px-8 h-16 max-w-7xl mx-auto w-full">
+<div class="flex items-center gap-8">
+<div class="text-xl font-black text-emerald-800 dark:text-emerald-100 tracking-tighter">
+                    Hymo Flour Partner
+                </div>
+<!-- Navigation Shell: Web -->
+<nav class="hidden md:flex gap-6 font-sans tracking-tight text-sm font-medium uppercase h-full items-center pt-1">
+<a class="text-slate-600 dark:text-slate-400 hover:text-emerald-600 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors duration-200 px-2 py-1 rounded" href="Home page.html">Beranda</a>
+<a class="text-emerald-700 dark:text-emerald-400 border-b-2 border-emerald-700 dark:border-emerald-400 pb-1 font-bold px-2 h-full flex items-center mt-1" href="Shop page.html">Belanja</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-emerald-600 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors duration-200 px-2 py-1 rounded" href="Mitra page 2.html">Jadi Mitra</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-emerald-600 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors duration-200 px-2 py-1 rounded" href="About us.html">Tentang Kami</a>
+</nav>
+</div>
+<div class="flex items-center">
+<button class="font-sans tracking-tight text-sm font-medium uppercase text-emerald-700 dark:text-emerald-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors duration-200 px-4 py-2 rounded active:scale-95 transition-transform flex items-center gap-2 border border-emerald-200 rounded-full">
+<span class="material-symbols-outlined" style="font-size: 18px;">account_circle</span>
+                    Partner Profile
+                </button>
+</div>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-[48px]">
+<!-- Header Section -->
+<div class="mb-10">
+<div class="flex items-center gap-2 mb-2">
+<span class="font-label-caps text-label-caps text-primary bg-primary-fixed/20 px-3 py-1 rounded-full">Step 2 of 2</span>
+<span class="font-label-caps text-label-caps text-outline">Input data</span>
+</div>
+<h1 class="font-headline-md text-headline-md text-on-surface">Setor Limbah Biji Nangka</h1>
+<p class="font-body-md text-body-md text-on-surface-variant mt-2 max-w-2xl">Mohon berikan detail mengenai pengajuan awal limbah biji nangka Anda untuk menyelesaikan profil mitra Anda dan mulai menghasilkan pendapatan.</p>
+</div>
+<!-- Layout Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Form -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-8">
+<form class="space-y-8">
+<!-- Weight Input -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2" for="estimated-weight">Estimasi berat</label>
+<div class="relative form-input-focus rounded-lg transition-shadow duration-200 border border-outline-variant bg-surface-bright flex items-center overflow-hidden">
+<span class="material-symbols-outlined pl-4 text-outline" data-icon="scale">scale</span>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-md text-body-md text-on-surface py-3 px-4 placeholder-outline-variant" id="estimated-weight" name="estimated-weight" placeholder="0.00" type="number"/>
+<span class="pr-4 font-body-md text-body-md text-outline bg-surface-container-low h-full flex items-center px-4 border-l border-outline-variant">kg</span>
+</div>
+<p class="mt-2 text-xs text-outline">Berat Minimal 10kg</p>
+</div>
+<!-- Date & Method Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Date -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2" for="collection-date">Tanggal pengambilan</label>
+<div class="relative form-input-focus rounded-lg transition-shadow duration-200 border border-outline-variant bg-surface-bright flex items-center overflow-hidden">
+<span class="material-symbols-outlined pl-4 text-outline" data-icon="calendar_month">calendar_month</span>
+<input class="w-full bg-transparent border-none focus:ring-0 font-body-md text-body-md text-on-surface py-3 px-4 text-on-surface-variant" id="collection-date" name="collection-date" type="date"/>
+</div>
+</div>
+<!-- Method -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2">Metode penyerahan</label>
+<div class="flex gap-4">
+<label class="flex-1 relative cursor-pointer group">
+<input checked="" class="peer sr-only" name="method" type="radio" value="pickup"/>
+<div class="border border-outline-variant rounded-lg p-3 text-center peer-checked:border-primary peer-checked:bg-primary/5 transition-colors duration-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-outline peer-checked:text-primary transition-colors" data-icon="local_shipping">local_shipping</span>
+<span class="font-body-md text-body-md text-on-surface-variant peer-checked:text-primary font-medium transition-colors">Pickup</span>
+</div>
+</label>
+<label class="flex-1 relative cursor-pointer group">
+<input class="peer sr-only" name="method" type="radio" value="dropoff"/>
+<div class="border border-outline-variant rounded-lg p-3 text-center peer-checked:border-primary peer-checked:bg-primary/5 transition-colors duration-200 flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-outline peer-checked:text-primary transition-colors" data-icon="store">store</span>
+<span class="font-body-md text-body-md text-on-surface-variant peer-checked:text-primary font-medium transition-colors">Drop-off</span>
+</div>
+</label>
+</div>
+</div>
+</div>
+<!-- Location -->
+<div>
+<label class="block font-label-caps text-label-caps text-on-surface mb-2" for="location">Detail lokasi pengambilan</label>
+<div class="relative form-input-focus rounded-lg transition-shadow duration-200 border border-outline-variant bg-surface-bright overflow-hidden">
+<textarea class="w-full bg-transparent border-none focus:ring-0 font-body-md text-body-md text-on-surface p-4 placeholder-outline-variant resize-none" id="location" name="location" placeholder="Masukkan alamat lengkap, nama gedung, atau instruksi khusus untuk tim logistik serta lampirkan link lokasi anda." rows="3"></textarea>
+</div>
+</div>
+<hr class="border-surface-variant my-8"/>
+<!-- Actions -->
+<div class="flex justify-end gap-4">
+<button class="px-6 py-3 rounded-lg border border-outline-variant text-on-surface font-label-caps text-label-caps hover:bg-surface-bright transition-colors" type="button">Simpan</button>
+<button class="px-8 py-3 rounded-lg bg-primary text-on-primary font-label-caps text-label-caps hover:bg-surface-tint transition-colors shadow-sm flex items-center gap-2" type="button">
+                                Selesai
+                                <span class="material-symbols-outlined" data-icon="arrow_forward" style="font-size: 16px;">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+<!-- Right Column: Widget -->
+<div class="lg:col-span-4 space-y-6">
+<!-- Incentive Widget -->
+<div class="bg-surface-container-low border border-surface-variant rounded-xl p-6 relative overflow-hidden group">
+<!-- Decorative background element -->
+<div class="absolute -right-10 -top-10 w-40 h-40 bg-primary-fixed/20 rounded-full blur-3xl group-hover:bg-primary-fixed/30 transition-colors duration-500"></div>
+<div class="relative z-10">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="payments" data-weight="fill">payments</span>
+<h3 class="font-title-sm text-title-sm text-on-surface">Estimasi Insentif</h3>
+</div>
+<div class="mb-8">
+<p class="font-label-caps text-label-caps text-outline uppercase tracking-wider mb-1">Total Prnilaian</p>
+<div class="flex items-baseline gap-1">
+<span class="font-headline-md text-headline-md text-primary">Rp 0</span>
+<span class="font-body-md text-body-md text-on-surface-variant">.00</span>
+</div>
+</div>
+<div class="space-y-4 pt-4 border-t border-outline-variant/30">
+<div class="flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Harga saat ini</span>
+<span class="font-body-md text-body-md text-on-surface font-medium">Rp 2.000 / kg</span>
+</div>
+<div class="flex justify-between items-center">
+</div>
+</div>
+<div class="mt-6 bg-surface-bright p-4 rounded-lg border border-outline-variant/50 flex gap-3 items-start">
+<span class="material-symbols-outlined text-secondary mt-0.5" data-icon="info" style="font-size: 20px;">info</span>
+<p class="font-body-md text-[14px] leading-tight text-on-surface-variant">Penilaian dilakukan berdasarkan pengujian kelayakan. Pembayaran akhir ditentukan setelah inspeksi kualitas oleh tim Hymo.</p>
+</div>
+</div>
+</div>
+<!-- Info Card -->
+<div class="bg-surface-container-lowest border border-surface-variant rounded-xl p-6 relative overflow-hidden">
+<!-- Image mapping for Agri-Tech feel -->
+<div class="absolute inset-0 opacity-5 pointer-events-none" data-alt="close up abstract texture of organic seed hulls or agricultural waste in subtle lighting" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBVzgyOgiSV9h4iaRtEnB4mTu1aJGVEmcOAb2GI-laKluk9rSrb8i7GU4sfh_T-2aA7pFNWB4yy2up3gB8F6nnLZWAFTDh1aZybGY9I95R7pzyN1RZLc5iLKAA9klzcCJaAESD-5z1C99Wmw6HMLA-Q1z9nRvrW64W0PqpfGMONnLUIg5fddYY8NEIvxKtxAWdG1M7igm0MFPw9e0sgORv90U3PzeouXaQum14t6jI7rUOuybGlP8MR1PTpq2Npalpb_6koVt79l34m'); background-size: cover; background-position: center;"></div>
+<div class="relative z-10 flex gap-4">
+<div class="w-12 h-12 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined" data-icon="eco" data-weight="fill">eco</span>
+</div>
+<div>
+<h4 class="font-title-sm text-title-sm text-on-surface mb-1">Standar kualitas Hymo</h4>
+<p class="font-body-md text-[14px] text-on-surface-variant">Pastikan biji bebas dari daging buah yang berlebihan dan disimpan dalam wadah yang berpori agar tetap mempertahankan kualitas</p>
+<a class="inline-block mt-2 font-label-caps text-label-caps text-primary hover:underline" href="#">Lihat detail</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer JSON Exec -->
+<footer class="bg-slate-50 dark:bg-slate-950 docked full-width bottom border-t border-slate-200 dark:border-slate-800 flat no shadows mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center px-10 py-12 max-w-7xl mx-auto w-full">
+<div class="text-lg font-bold text-emerald-800 dark:text-emerald-200 mb-6 md:mb-0">
+                © 2026 Hymo Flour Agri-Tech Division. All rights reserved.
+            </div>
+<nav class="flex flex-wrap justify-center gap-6 text-xs font-semibold tracking-wide uppercase">
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer" href="#">Terms of Service</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer" href="#">Privacy Policy</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer" href="#">Waste Standards</a>
+<a class="text-slate-500 dark:text-slate-400 hover:text-emerald-600 dark:hover:text-emerald-400 transition-colors cursor-pointer" href="#">Partner Support</a>
+</nav>
+</div>
+</footer>
+</body></html>
